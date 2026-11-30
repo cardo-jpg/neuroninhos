@@ -1,0 +1,258 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Neuroninhos · Atividades para estimular em casa</title><meta name="description" content="Atividades em PDF para imprimir e estimular atenção, memória e coordenação de crianças autistas, com TDAH e outras condições. Edição de Natal com Calendário do Advento."><meta property="og:title" content="Neuroninhos · Atividades para estimular em casa"><meta property="og:description" content="Atividades em PDF para imprimir e estimular atenção, memória e coordenação de crianças autistas, com TDAH e outras condições. Edição de Natal com Calendário do Advento."><meta property="og:image" content="https://neuroninhos.com.br/img/og.jpg"><meta property="og:url" content="https://neuroninhos.com.br/"><meta property="og:type" content="website"><link rel="canonical" href="https://neuroninhos.com.br/"><link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="img/icone-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Gochi+Hand&family=Nunito:wght@400;700&display=swap"><style>
+/* Layout: folha de caderno pautado (linhas azuis + margem vermelha) alternando com faixas lisas; uma lousa verde e um bloco de Natal; materiais aparecem como páginas presas com fita */
+:root { --papel: #FFFEF7; --pauta: #D6E6F5; --margem: #F4A3A0; --grafite: #2B2D42; --grafite-2: #5B5E76;
+  --vermelho: #E5383B; --vermelho-esc: #B8242A; --azul: #2F7DE1; --verde: #22955A; --verde-esc: #17723F; --amarelo: #FFC93C; --rosa: #F27BA8;
+  --lousa: #234A3A; --natal: #FDF1E7; --branco: #FFFFFF;
+  --f-tit: 'Baloo 2', 'Trebuchet MS', sans-serif; --f-txt: 'Nunito', 'Segoe UI', sans-serif; --f-mao: 'Gochi Hand', 'Comic Sans MS', cursive; color-scheme: light }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--papel); color: var(--grafite); font: 400 1.0625rem/1.65 var(--f-txt) }
+h1, h2, h3, h4 { font-family: var(--f-tit); font-weight: 700; line-height: 1.08; margin: 0; text-wrap: balance }
+p { margin: 0 } img { max-width: 100%; height: auto; display: block } ul, ol { margin: 0; padding: 0 }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)) }
+.faixa { padding-block: clamp(3.5rem, 8vw, 6rem) }
+.folha { background-color: var(--papel); background-image: linear-gradient(90deg, transparent calc(max(16px, 3vw) + 34px), var(--margem) calc(max(16px, 3vw) + 34px) calc(max(16px, 3vw) + 36px), transparent calc(max(16px, 3vw) + 36px)),
+  repeating-linear-gradient(transparent 0 33px, var(--pauta) 33px 34px) }
+.lapis { font: 400 1.45rem/1.2 var(--f-mao); color: var(--vermelho-esc); margin-bottom: .5rem; transform: rotate(-1.5deg); transform-origin: left }
+.h2 { font-size: clamp(2rem, 4.4vw, 3.1rem); max-width: 22ch; margin-bottom: 2.2rem }
+.giz { background: linear-gradient(transparent 58%, rgba(255,201,60,.85) 58% 92%, transparent 92%); -webkit-box-decoration-break: clone; box-decoration-break: clone; padding: 0 .12em }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; font: 700 1.1rem var(--f-tit); text-decoration: none; padding: .95rem 1.6rem; border-radius: 14px; border: 2.5px solid var(--grafite); box-shadow: 4px 4px 0 var(--grafite); transition: transform .12s, box-shadow .12s; text-align: center }
+.btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--grafite) } .btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--grafite) }
+.btn:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid var(--azul); outline-offset: 3px }
+.btn-vermelho { background: var(--vermelho); color: var(--branco) } .btn-verde { background: var(--verde); color: var(--branco) }
+.btn-branco { background: var(--branco); color: var(--grafite) } .btn-tinta { background: var(--grafite); color: var(--branco) } .pequeno { padding: .55rem 1rem; font-size: .98rem; box-shadow: 3px 3px 0 var(--vermelho) }
+.carimbo { display: inline-block; font: 700 .85rem var(--f-tit); letter-spacing: .08em; text-transform: uppercase; color: var(--vermelho); border: 2.5px solid currentColor; border-radius: 8px; padding: .2rem .7rem; transform: rotate(-3deg); margin-bottom: .9rem }
+.carimbo.verde { color: var(--verde) }
+.fita { position: absolute; top: -12px; left: 50%; width: 92px; height: 26px; transform: translateX(-50%) rotate(-4deg); background: rgba(255,201,60,.75); box-shadow: 0 1px 2px rgba(0,0,0,.08); z-index: 2 }
+
+.topo { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--papel); border-bottom: 2px dashed var(--pauta) }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 21; background: var(--papel) }
+.topo-in { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: .7rem }
+.logo { font: 800 1.6rem var(--f-tit); color: var(--vermelho); text-decoration: none; letter-spacing: -.01em }
+
+.hero { position: relative; padding-block: clamp(3.5rem, 7vw, 5.5rem) clamp(3.5rem, 8vw, 6rem) }
+.espiral { position: absolute; top: 14px; left: 0; right: 0; height: 22px; background: radial-gradient(circle at 12px 11px, var(--grafite) 0 5px, transparent 5.5px) 0 0 / 38px 22px repeat-x; opacity: .85 }
+.hero-in { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(2rem, 5vw, 4rem); align-items: center }
+.hero-txt { min-width: 0; display: grid; gap: 1.3rem }
+.hero h1 { font-size: clamp(2.4rem, 5.6vw, 4.2rem); line-height: 1.02 }
+.lead { font-size: 1.2rem; color: var(--grafite-2); max-width: 34rem }
+.acoes { display: flex; flex-wrap: wrap; gap: .9rem } .acoes.centro { justify-content: center }
+.publico { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem }
+.publico-tit { font: 400 1.25rem var(--f-mao); color: var(--azul); margin-bottom: -.6rem }
+.publico a { display: inline-block; font-weight: 700; font-size: .92rem; color: var(--grafite); text-decoration: none; background: var(--branco); border: 2px solid var(--grafite); border-radius: 999px; padding: .25rem .85rem; box-shadow: 2px 2px 0 var(--grafite); transition: transform .12s, box-shadow .12s }
+.publico a::after { content: " →"; color: var(--vermelho) }
+.publico a:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--vermelho); background: #FFF0B3 }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth } } [id] { scroll-margin-top: 5.5rem }
+.comece-nota { color: var(--grafite-2); max-width: 46rem; margin: -1.2rem 0 2rem }
+.perfis { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.3rem }
+.perfil { background: var(--branco); border: 2.5px solid var(--grafite); border-radius: 18px; padding: 1.3rem; display: grid; gap: .6rem; align-content: start; transition: box-shadow .2s, transform .2s }
+.perfil h3 { font-size: 1.45rem } .perfil > p { color: var(--grafite-2); font-size: .98rem }
+.perfil ul { list-style: none; display: grid; gap: .55rem; margin-top: .3rem }
+.perfil li { display: grid; grid-template-columns: 44px 1fr auto; gap: .7rem; align-items: center; border-top: 2px dashed var(--pauta); padding-top: .55rem }
+.perfil li img { border-radius: 4px; box-shadow: 0 2px 6px rgba(43,45,66,.18) } .perfil li span { min-width: 0; display: grid; line-height: 1.25 }
+.perfil li small { color: var(--grafite-2); font-weight: 700 }
+.perfil:target { box-shadow: 8px 8px 0 var(--amarelo); transform: rotate(-.6deg); border-color: var(--vermelho) }
+.perfil:target h3 { background: linear-gradient(transparent 58%, rgba(255,201,60,.85) 58% 92%, transparent 92%); justify-self: start }
+.hero-mesa { position: relative; min-width: 0; height: clamp(380px, 46vw, 540px) }
+.hero-mesa figure { position: absolute; margin: 0; background: var(--branco); padding: 8px; box-shadow: 0 6px 14px rgba(43,45,66,.18); width: 54% }
+.hero-mesa .p1 { left: 0; top: 4%; transform: rotate(-6deg) } .hero-mesa .p2 { right: 0; top: 0; transform: rotate(5deg) } .hero-mesa .p3 { left: 23%; top: 30%; transform: rotate(-1deg); z-index: 3 }
+.nota-lapis { position: absolute; right: 2%; bottom: -6%; font: 400 1.35rem/1.15 var(--f-mao); color: var(--azul); transform: rotate(-6deg); z-index: 4 }
+
+.natal { background: var(--natal); border-block: 3px dashed var(--vermelho); padding-block: clamp(3.5rem, 7vw, 5rem) }
+.natal-in { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(2rem, 5vw, 4rem); align-items: center }
+.natal-img { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; min-width: 0 }
+.natal-img figure { position: relative; margin: 0; background: var(--branco); padding: 8px; box-shadow: 0 5px 12px rgba(43,45,66,.16) }
+.natal-img figure:first-child { transform: rotate(-3deg) } .natal-img figure:last-child { transform: rotate(3deg) translateY(24px) }
+.natal-txt { min-width: 0; display: grid; gap: 1rem; justify-items: start }
+.natal-txt h2 { font-size: clamp(2rem, 4.2vw, 3rem); color: var(--vermelho-esc) }
+.natal-txt > p { font-size: 1.1rem; max-width: 36rem }
+.checks { list-style: none; display: grid; gap: .45rem }
+.checks li { padding-left: 1.9rem; position: relative; font-weight: 700 } .checks li::before { content: "✓"; position: absolute; left: 0; top: -.1rem; font: 400 1.5rem/1 var(--f-mao); color: var(--verde) }
+.natal-pe, .kit-pe { display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; margin-top: .4rem }
+.valor { font: 800 2.2rem/1 var(--f-tit); color: var(--grafite) } .valor small { font-size: .45em; margin-right: .15em; vertical-align: .9em } .valor.grande { font-size: 3.2rem }
+
+.bilhetes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem }
+.virada-linha { margin-top: 3rem; display: flex; flex-wrap: wrap; gap: 1.5rem 2.5rem; align-items: center; justify-content: space-between } .virada-linha .virada { margin: 0 }
+.mini-nota { font: 400 1.2rem var(--f-mao); color: var(--verde-esc); margin-top: -.6rem }
+.btn-amarelo { background: var(--amarelo); color: var(--grafite); margin-top: 1.4rem }
+.passos-linha { list-style: none; counter-reset: p; display: flex; flex-wrap: wrap; gap: .6rem 1.6rem; margin: -1rem 0 2rem; font-size: 1rem }
+.passos-linha li { counter-increment: p; display: flex; align-items: center; gap: .5rem } .passos-linha li::before { content: counter(p); width: 1.8rem; height: 1.8rem; flex: none; border-radius: 50%; background: var(--azul); color: var(--branco); display: grid; place-items: center; font: 800 .95rem var(--f-tit); border: 2px solid var(--grafite) }
+.faq-wrap .btn { margin-top: -1rem }
+.barra-zap { display: none }
+.bilhete { margin: 0; padding: 1.4rem 1.3rem 1.6rem; font: 400 1.38rem/1.3 var(--f-mao); transform: rotate(var(--r)); box-shadow: 0 4px 8px rgba(43,45,66,.12); position: relative }
+.bilhete::before { content: "“"; display: block; font: 800 2.4rem/0.6 var(--f-tit); opacity: .35; margin-bottom: .4rem }
+.b-amarelo { background: #FFF0B3 } .b-rosa { background: #FFDCE7 } .b-azul { background: #DCEBFF } .b-verde { background: #DDF4E4 }
+.virada { margin-top: 3rem; font: 700 clamp(1.5rem, 3.2vw, 2.2rem)/1.25 var(--f-tit); max-width: 32ch }
+
+.habs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem }
+.hab { display: grid; grid-template-columns: 130px 1fr; gap: 1.1rem; align-items: center; background: var(--branco); border: 2.5px solid var(--grafite); border-radius: 18px; padding: 1rem }
+.hab > div { min-width: 0 } .hab-img img { border-radius: 6px; border: 1px solid #e4e6ee }
+.etiqueta { display: inline-block; font: 700 1.25rem var(--f-tit); padding: .1rem .8rem; border-radius: 8px; margin-bottom: .35rem; color: var(--branco) }
+.h-vermelho .etiqueta { background: var(--vermelho) } .h-azul .etiqueta { background: var(--azul) } .h-verde .etiqueta { background: var(--verde) } .h-amarelo .etiqueta { background: var(--amarelo); color: var(--grafite) }
+.hab p { color: var(--grafite-2) }
+.extras { margin-top: 2rem; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem }
+.extras p { border-top: 3px solid var(--grafite); padding-top: .7rem; color: var(--grafite-2) } .extras b { color: var(--grafite); display: block; font-family: var(--f-tit); font-size: 1.1rem }
+
+.lousa { background: var(--lousa); color: #F3F6EE; padding-block: clamp(3.5rem, 7vw, 5rem); border-top: 14px solid #8B5A34; border-bottom: 14px solid #8B5A34 }
+.lousa-in { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: center }
+.lousa h2 { font-size: clamp(1.9rem, 3.8vw, 2.7rem); font-weight: 600 } .giz-branco { color: var(--amarelo) }
+.lousa ul { list-style: none; display: grid; gap: .9rem; min-width: 0 }
+.lousa li { font: 400 1.4rem/1.3 var(--f-mao); padding-left: 1.8rem; position: relative } .lousa li::before { content: "★"; position: absolute; left: 0; color: var(--amarelo); font-size: 1.1rem; top: .15rem }
+
+.isca { display: grid; grid-template-columns: 180px 1fr; gap: 1.6rem; align-items: center; background: var(--branco); border: 2.5px dashed var(--verde); border-radius: 20px; padding: 1.4rem; margin-bottom: 2.6rem }
+.isca > div { min-width: 0; display: grid; gap: .6rem; justify-items: start } .isca h3 { font-size: 1.8rem } .isca-img img { border-radius: 10px; transform: rotate(-3deg) }
+.degrau { font-size: 1.5rem; margin: 0 0 1.1rem; display: inline-block; background: linear-gradient(transparent 62%, rgba(47,125,225,.25) 62%) }
+.fichas { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1.2rem; margin-bottom: 2.6rem }
+.ficha { background: var(--branco); border: 2px solid var(--grafite); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; position: relative }
+.ficha::before { content: ""; height: 8px; background: var(--c, var(--vermelho)) }
+.f-vermelho { --c: var(--vermelho) } .f-azul { --c: var(--azul) } .f-verde { --c: var(--verde) } .f-amarelo { --c: var(--amarelo) } .f-rosa { --c: var(--rosa) }
+.ficha-capa { background: #F4F6FA; padding: 12px 18px 0 } .ficha-capa img { box-shadow: 0 3px 8px rgba(43,45,66,.15) }
+.ficha-info { padding: 1rem; display: flex; flex-direction: column; gap: .4rem; flex: 1; background: repeating-linear-gradient(var(--branco) 0 25px, #E3EEF8 25px 26px) }
+.ficha-info h4 { font-size: 1.2rem } .ficha-info p { font-size: .94rem; color: var(--grafite-2); flex: 1 }
+.ficha-pe { display: flex; justify-content: space-between; align-items: center; gap: .5rem; margin-top: .5rem } .ficha-pe .valor { font-size: 1.6rem }
+.btn-zap { font: 700 1rem var(--f-tit); color: var(--branco); background: var(--verde); text-decoration: none; padding: .55rem 1rem; border-radius: 10px; border: 2px solid var(--grafite) }
+.btn-zap:hover { background: var(--verde-esc) }
+.kit { display: grid; grid-template-columns: 1.3fr .7fr; gap: 2rem; align-items: center; background: var(--amarelo); border: 3px solid var(--grafite); border-radius: 22px; padding: clamp(1.4rem, 4vw, 2.6rem); box-shadow: 8px 8px 0 var(--grafite) }
+.kit-txt { min-width: 0; display: grid; gap: .7rem; justify-items: start } .kit h3 { font-size: clamp(1.9rem, 4vw, 2.6rem) } .kit .carimbo { background: var(--branco) }
+.de { text-decoration: line-through; color: var(--grafite-2); font-weight: 700 } .obs { font: 400 1.3rem var(--f-mao) }
+.kit-img { position: relative; min-width: 0; display: grid; gap: .8rem } .kit-img img { border: 6px solid var(--branco); box-shadow: 0 5px 10px rgba(43,45,66,.18) }
+.kit-img img:first-child { transform: rotate(3deg) } .kit-img img:last-child { transform: rotate(-3deg); width: 70%; justify-self: end }
+
+.galeria { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.6rem 1.2rem }
+.galeria figure { position: relative; margin: 0; background: var(--branco); padding: 8px 8px 0; box-shadow: 0 10px 22px rgba(43,45,66,.15); transform: rotate(var(--r)) }
+.galeria figcaption { font: 400 1.15rem/1.2 var(--f-mao); text-align: center; padding: .5rem 0 .6rem }
+
+.mural { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6rem 1.2rem }
+.recado { margin: 0; background: var(--branco); padding: 1rem; box-shadow: 0 10px 22px rgba(43,45,66,.14); transform: rotate(var(--r)); display: grid; gap: .7rem }
+.recado blockquote { margin: 0; font-size: 1.02rem } .recado figcaption { font-size: .9rem; color: var(--grafite-2) }
+.recado.vazio .espaco { min-height: 150px; border: 2px dashed #B9C3D6; border-radius: 10px; display: grid; place-items: center; text-align: center; padding: 1rem; color: var(--grafite-2); font: 400 1.2rem/1.25 var(--f-mao) }
+.aviso-prev { grid-column: 1 / -1; background: #FFF0B3; border-radius: 10px; padding: .8rem 1rem; font-weight: 700 }
+
+.passos { list-style: none; counter-reset: p; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem }
+.passos li { counter-increment: p; background: var(--branco); border: 2.5px solid var(--grafite); border-radius: 18px; padding: 1.3rem; position: relative; padding-top: 2.4rem }
+.passos li::before { content: counter(p); position: absolute; top: -1.2rem; left: 1rem; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: var(--azul); color: var(--branco); display: grid; place-items: center; font: 800 1.3rem var(--f-tit); border: 2.5px solid var(--grafite) }
+.passos b { font-family: var(--f-tit); font-size: 1.15rem; display: block }
+.garantia { margin-top: 2rem; font: 400 1.5rem var(--f-mao); color: var(--verde-esc) }
+.faq-wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: 2rem } .faq-wrap > div { min-width: 0 }
+.faq details { border-bottom: 2px dashed var(--pauta); padding: 1rem 0 } .faq summary { font: 700 1.15rem var(--f-tit); cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 1rem }
+.faq summary::after { content: "+"; font-size: 1.6rem; line-height: 1; color: var(--vermelho) } .faq details[open] summary::after { content: "−" }
+.faq summary::-webkit-details-marker { display: none } .faq details p { margin-top: .6rem; color: var(--grafite-2) }
+.final { padding-block: clamp(4rem, 9vw, 6.5rem); text-align: center } .final-in { display: grid; gap: 2rem; justify-items: center }
+.final h2 { font-size: clamp(2rem, 4.6vw, 3.2rem); max-width: 22ch }
+.rodape { background: var(--grafite); color: #D9DBE7; padding-block: 2.2rem 6rem; font-size: .92rem } .rodape .wrap { display: grid; gap: .6rem }
+.zap-flut { position: fixed; right: calc(18px + env(safe-area-inset-right, 0px)); bottom: calc(18px + env(safe-area-inset-bottom, 0px)); width: 60px; height: 60px; border-radius: 50%; background: #1FAF5A; color: var(--branco); display: grid; place-items: center; border: 2.5px solid var(--grafite); box-shadow: 3px 3px 0 var(--grafite); z-index: 30 }
+@media (max-width: 1200px) { .folha { background-image: linear-gradient(90deg, transparent 8px, var(--margem) 8px 10px, transparent 10px), repeating-linear-gradient(transparent 0 33px, var(--pauta) 33px 34px) } }
+@media (max-width: 880px) {
+  .barra-zap { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 29; background: var(--papel); border-top: 2px solid var(--grafite); padding: .6rem max(12px, env(safe-area-inset-right, 0px)) calc(.6rem + env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px)) }
+  .barra-zap .btn { width: 100%; box-shadow: 3px 3px 0 var(--grafite) } .zap-flut { display: none } .rodape { padding-bottom: 7rem }
+  .topo .pequeno { font-size: .85rem; padding: .45rem .7rem }
+  .hero-in, .natal-in, .lousa-in, .faq-wrap, .kit { grid-template-columns: 1fr }
+  .bilhetes, .mural, .passos { grid-template-columns: 1fr } .habs { grid-template-columns: 1fr } .extras, .galeria { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .hero-mesa { height: clamp(320px, 88vw, 460px) } .natal-img figure:last-child { transform: rotate(3deg) }
+}
+@media (max-width: 520px) { .hab { grid-template-columns: 90px 1fr } .isca { grid-template-columns: 1fr } .isca-img { max-width: 150px } .lapis { font-size: 1.3rem } }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none } }
+</style></head><body>
+<header class="topo"><div class="wrap topo-in"><a class="logo" href="#inicio">Neuroninhos</a>
+<a class="btn btn-verde pequeno" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Lead">Material grátis no WhatsApp</a></div></header>
+
+<section class="hero folha" id="inicio"><div class="espiral" aria-hidden="true"></div><div class="wrap hero-in">
+<div class="hero-txt">
+<p class="lapis">para mães, pais e professoras de crianças atípicas</p>
+<h1>A terapeuta disse para estimular em casa. <span class="giz">Ninguém te ensinou como.</span></h1>
+<p class="lead">Mais de 300 atividades em PDF para imprimir, separadas por habilidade e por nível. Você abre, imprime e senta junto com a criança. Sem tela e sem inventar nada.</p>
+<div class="acoes"><a class="btn btn-verde" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Lead">Receber o 1º material grátis</a><a class="btn btn-branco" href="#loja">Ver os materiais</a></div>
+<p class="mini-nota">12 Cartas das Emoções, de presente, direto no seu WhatsApp.</p>
+<p class="publico-tit">Toque e veja por onde começar:</p><ul class="publico"><li><a href="#comece-tea">Autismo (TEA)</a></li><li><a href="#comece-tdah">TDAH</a></li><li><a href="#comece-down">Síndrome de Down</a></li><li><a href="#comece-atraso">Atraso no desenvolvimento</a></li><li><a href="#comece-atencao">Dificuldade de atenção</a></li></ul>
+</div>
+<div class="hero-mesa" aria-label="Páginas do material">
+<figure class="p1"><span class="fita"></span><img src="img/web/cena_1.webp" width="640" height="906" alt="Cena na Memória: no parque" fetchpriority="high" decoding="async" class=""></figure>
+<figure class="p2"><span class="fita"></span><img src="img/web/v1_detetive.webp" width="640" height="906" alt="Detetive: o que sumiu?" fetchpriority="high" decoding="async" class=""></figure>
+<figure class="p3"><span class="fita"></span><img src="img/web/v2_lab.webp" width="640" height="906" alt="Labirinto" fetchpriority="high" decoding="async" class=""></figure>
+<p class="nota-lapis">tudo isso cabe na<br>mesa da cozinha ↓</p>
+</div></div></section>
+
+<section class="natal" id="natal"><div class="wrap natal-in">
+<div class="natal-img"><figure><span class="fita"></span><img src="img/web/natal_cal.webp" width="640" height="906" alt="Calendário do Advento: dias 1 a 12" loading="lazy" decoding="async" class=""></figure><figure><span class="fita"></span><img src="img/web/capa_natal.webp" width="640" height="906" alt="Capa do Natal dos Neuroninhos" loading="lazy" decoding="async" class=""></figure></div>
+<div class="natal-txt"><span class="carimbo">Edição de Natal</span>
+<h2>Um presente por dia até o Natal. Sem tela.</h2>
+<p>O <b>Calendário do Advento Neuro</b> tem 24 missões curtas, de 1 a 24 de dezembro: labirinto do Papai Noel, cenas de Natal, sudoku, caça aos sinos, cartão para montar e brincadeiras com o corpo. A cada missão, a criança pinta uma estrela.</p>
+<div class="natal-pe"><span class="valor"><small>R$</small>14,90</span><a class="btn btn-verde" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero pelo WhatsApp</a></div>
+</div></div></section>
+
+<section class="faixa folha"><div class="wrap">
+<p class="lapis">se você já pensou alguma dessas coisas</p><h2 class="h2">Esta página foi feita para você.</h2>
+<div class="bilhetes"><blockquote class="bilhete b-amarelo" style="--r:-2deg">Saí da consulta com a orientação de estimular em casa e voltei sem saber nem por onde começar.</blockquote><blockquote class="bilhete b-rosa" style="--r:1.5deg">A fila da terapia é de meses. E eu sinto que cada mês conta.</blockquote><blockquote class="bilhete b-verde" style="--r:2deg">Quando tiro o celular, vem a crise. Quando deixo, vem a culpa.</blockquote></div>
+<div class="virada-linha"><p class="virada">Não é falta de amor nem de esforço. <span class="giz">É falta do material certo.</span></p>
+<a class="btn btn-verde" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Lead">Começar com um material grátis</a></div>
+</div></section>
+
+<section class="faixa"><div class="wrap">
+<p class="lapis">o que vem nos materiais</p><h2 class="h2">Quatro habilidades, três níveis em cada atividade</h2>
+<div class="habs"><div class="hab h-vermelho"><div class="hab-img"><img src="img/web/v1_caca.webp" width="640" height="906" alt="Atenção" loading="lazy" decoding="async" class=""></div><div><span class="etiqueta">Atenção</span><p>Caça às bolinhas, cores trocadas, siga a seta, qual é o diferente</p></div></div><div class="hab h-azul"><div class="hab-img"><img src="img/web/cena_1.webp" width="640" height="906" alt="Memória" loading="lazy" decoding="async" class=""></div><div><span class="etiqueta">Memória</span><p>Cenas com perguntas, detetive da lupa, lista de compras, jogo da memória</p></div></div><div class="hab h-verde"><div class="hab-img"><img src="img/web/v1_maos.webp" width="640" height="906" alt="Coordenação" loading="lazy" decoding="async" class=""></div><div><span class="etiqueta">Coordenação</span><p>Mãos e cores, traçados, labirintos, palitos e ritmo do corpo</p></div></div><div class="hab h-amarelo"><div class="hab-img"><img src="img/web/v2_sudoku.webp" width="640" height="906" alt="Raciocínio" loading="lazy" decoding="async" class=""></div><div><span class="etiqueta">Raciocínio</span><p>Sudoku de figuras, sequências, categorias, sombras e formas</p></div></div></div>
+<div class="extras"><p><b>Caixinha de montar</b> para guardar cada baralho</p><p><b>Gabarito</b> com as respostas</p><p><b>Registro de evolução</b> para anotar o progresso</p><p><b>Dicas de uso</b> em casa, na escola e no atendimento</p></div>
+</div></section>
+
+<section class="lousa"><div class="wrap lousa-in">
+<div><p class="lapis giz-branco">para professoras e terapeutas</p>
+<h2>25 alunos, uma criança com laudo e nenhum tempo para preparar material adaptado.</h2>
+<a class="btn btn-amarelo" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Pedir indicação no WhatsApp</a></div>
+<ul><li>3 níveis por atividade: a turma faz a mesma ficha, cada um no seu ritmo.</li><li>Registro de evolução e dicas por objetivo para o atendimento.</li><li>Imprima quantas vezes precisar, para quantos alunos tiver.</li></ul>
+</div></section>
+
+<section class="faixa" id="comece"><div class="wrap">
+<p class="lapis">cada criança tem um jeito</p><h2 class="h2">Por onde começar</h2>
+<p class="comece-nota">Uma sugestão de ponto de partida. Toda criança é única: se tiver dúvida, chame no WhatsApp e conte um pouco sobre ela.</p>
+<div class="perfis"><article class="perfil" id="comece-tea"><h3>Autismo (TEA)</h3><p>Rotina previsível, emoções e memória visual costumam ser um bom começo.</p><ul><li><img src="img/web/capa_emocoes.webp" width="420" height="595" alt="Cartas das Emoções" loading="lazy" decoding="async" class=""><span><b>Cartas das Emoções</b><small>Grátis</small></span><a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Lead">Quero</a></li><li><img src="img/web/capa_memoria.webp" width="420" height="595" alt="Pacote Memória" loading="lazy" decoding="async" class=""><span><b>Pacote Memória</b><small>R$ 19,90</small></span><a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero</a></li><li><img src="img/web/capa_maos.webp" width="420" height="595" alt="Mãos em Ação" loading="lazy" decoding="async" class=""><span><b>Mãos em Ação</b><small>R$ 9,90</small></span><a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero</a></li></ul></article><article class="perfil" id="comece-tdah"><h3>TDAH</h3><p>Atividades curtas, com começo, meio e fim, que treinam esperar e prestar atenção.</p><ul><li><img src="img/web/capa_atencao.webp" width="420" height="595" alt="Pacote Atenção e Foco" loading="lazy" decoding="async" class=""><span><b>Pacote Atenção e Foco</b><small>R$ 19,90</small></span><a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero</a></li><li><img src="img/web/capa_logica.webp" width="420" height="595" alt="Pequeno Lógico" loading="lazy" decoding="async" class=""><span><b>Pequeno Lógico</b><small>R$ 9,90</small></span><a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero</a></li><li><img src="img/web/capa_tracados.webp" width="420" height="595" alt="Labirintos e Traçados" loading="lazy" decoding="async" class=""><span><b>Labirintos e Traçados</b><small>R$ 9,90</small></span><a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero</a></li></ul></article><article class="perfil" id="comece-down"><h3>Síndrome de Down</h3><p>Coordenação das mãos, traçados e jogos de memória com figuras grandes.</p><ul><li><img src="img/web/capa_maos.webp" width="420" height="595" alt="Mãos em Ação" loading="lazy" decoding="async" class=""><span><b>Mãos em Ação</b><small>R$ 9,90</small></span><a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero</a></li><li><img src="img/web/capa_tracados.webp" width="420" height="595" alt="Labirintos e Traçados" loading="lazy" decoding="async" class=""><span><b>Labirintos e Traçados</b><small>R$ 9,90</small></span><a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero</a></li><li><img src="img/web/capa_jogomemoria.webp" width="420" height="595" alt="Jogo da Memória" loading="lazy" decoding="async" class=""><span><b>Jogo da Memória</b><small>R$ 9,90</small></span><a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero</a></li></ul></article><article class="perfil" id="comece-atraso"><h3>Atraso no desenvolvimento</h3><p>Comece pelo nível 1 de coordenação e memória, sem pressa para subir.</p><ul><li><img src="img/web/capa_coordenacao.webp" width="420" height="595" alt="Pacote Coordenação" loading="lazy" decoding="async" class=""><span><b>Pacote Coordenação</b><small>R$ 17,90</small></span><a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero</a></li><li><img src="img/web/capa_jogomemoria.webp" width="420" height="595" alt="Jogo da Memória" loading="lazy" decoding="async" class=""><span><b>Jogo da Memória</b><small>R$ 9,90</small></span><a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero</a></li><li><img src="img/web/capa_emocoes.webp" width="420" height="595" alt="Cartas das Emoções" loading="lazy" decoding="async" class=""><span><b>Cartas das Emoções</b><small>Grátis</small></span><a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Lead">Quero</a></li></ul></article><article class="perfil" id="comece-atencao"><h3>Dificuldade de atenção</h3><p>Caça às bolinhas, siga a seta e detetive: atenção treinada brincando.</p><ul><li><img src="img/web/capa_atencao.webp" width="420" height="595" alt="Pacote Atenção e Foco" loading="lazy" decoding="async" class=""><span><b>Pacote Atenção e Foco</b><small>R$ 19,90</small></span><a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero</a></li><li><img src="img/web/capa_sumiu.webp" width="420" height="595" alt="O que sumiu?" loading="lazy" decoding="async" class=""><span><b>O que sumiu?</b><small>R$ 9,90</small></span><a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero</a></li><li><img src="img/web/capa_logica.webp" width="420" height="595" alt="Pequeno Lógico" loading="lazy" decoding="async" class=""><span><b>Pequeno Lógico</b><small>R$ 9,90</small></span><a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero</a></li></ul></article></div></div></section>
+
+<section class="faixa folha" id="loja"><div class="wrap">
+<p class="lapis">escolha por onde começar</p><h2 class="h2">Comece grátis. Depois é só subir.</h2>
+<ol class="passos-linha"><li><b>Toque em “Quero”</b> e o WhatsApp abre com a mensagem pronta</li><li><b>Pague no Pix</b></li><li><b>Receba o PDF</b> na hora e imprima</li></ol>
+<div class="isca"><div class="isca-img"><img src="img/web/capa_emocoes.webp" width="420" height="595" alt="Cartas das Emoções" loading="lazy" decoding="async" class=""></div><div><span class="carimbo verde">Grátis</span><h3>Cartas das Emoções</h3><p>12 cartas para a criança reconhecer e nomear o que sente. Com caixinha de montar.</p>
+<a class="btn btn-verde" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Lead">Receber grátis no WhatsApp</a></div></div>
+<h3 class="degrau">Minis · R$ 9,90 cada</h3><div class="fichas"><article class="ficha f-vermelho"><div class="ficha-capa"><img src="img/web/capa_sumiu.webp" width="420" height="595" alt="O que sumiu?" loading="lazy" decoding="async" class=""></div><div class="ficha-info">
+<h4>O que sumiu?</h4><p>50 cartas de memória visual, 10 categorias</p><div class="ficha-pe"><span class="valor"><small>R$</small>9,90</span>
+<a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero este</a></div></div></article><article class="ficha f-azul"><div class="ficha-capa"><img src="img/web/capa_maos.webp" width="420" height="595" alt="Mãos em Ação" loading="lazy" decoding="async" class=""></div><div class="ficha-info">
+<h4>Mãos em Ação</h4><p>Coordenação das duas mãos e ritmo</p><div class="ficha-pe"><span class="valor"><small>R$</small>9,90</span>
+<a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero este</a></div></div></article><article class="ficha f-verde"><div class="ficha-capa"><img src="img/web/capa_tracados.webp" width="420" height="595" alt="Labirintos e Traçados" loading="lazy" decoding="async" class=""></div><div class="ficha-info">
+<h4>Labirintos e Traçados</h4><p>18 fichas de pré-escrita</p><div class="ficha-pe"><span class="valor"><small>R$</small>9,90</span>
+<a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero este</a></div></div></article><article class="ficha f-amarelo"><div class="ficha-capa"><img src="img/web/capa_logica.webp" width="420" height="595" alt="Pequeno Lógico" loading="lazy" decoding="async" class=""></div><div class="ficha-info">
+<h4>Pequeno Lógico</h4><p>Sudoku de figuras e sequências</p><div class="ficha-pe"><span class="valor"><small>R$</small>9,90</span>
+<a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero este</a></div></div></article><article class="ficha f-rosa"><div class="ficha-capa"><img src="img/web/capa_jogomemoria.webp" width="420" height="595" alt="Jogo da Memória" loading="lazy" decoding="async" class=""></div><div class="ficha-info">
+<h4>Jogo da Memória</h4><p>80 cartas com verso e caixinha</p><div class="ficha-pe"><span class="valor"><small>R$</small>9,90</span>
+<a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero este</a></div></div></article></div>
+<h3 class="degrau">Pacotes por habilidade</h3><div class="fichas"><article class="ficha f-vermelho"><div class="ficha-capa"><img src="img/web/capa_atencao.webp" width="420" height="595" alt="Pacote Atenção e Foco" loading="lazy" decoding="async" class=""></div><div class="ficha-info">
+<h4>Pacote Atenção e Foco</h4><p>Caça às Bolinhas, Qual é o diferente?, Cores Trocadas, Siga a Seta, Conte e Escreva</p><div class="ficha-pe"><span class="valor"><small>R$</small>19,90</span>
+<a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero este</a></div></div></article><article class="ficha f-azul"><div class="ficha-capa"><img src="img/web/capa_memoria.webp" width="420" height="595" alt="Pacote Memória" loading="lazy" decoding="async" class=""></div><div class="ficha-info">
+<h4>Pacote Memória</h4><p>O que sumiu?, Cena na Memória e Lista de Compras</p><div class="ficha-pe"><span class="valor"><small>R$</small>19,90</span>
+<a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero este</a></div></div></article><article class="ficha f-verde"><div class="ficha-capa"><img src="img/web/capa_coordenacao.webp" width="420" height="595" alt="Pacote Coordenação" loading="lazy" decoding="async" class=""></div><div class="ficha-info">
+<h4>Pacote Coordenação</h4><p>Mãos e Cores, Traçados, Labirintos, Palitos e Ritmo do Corpo</p><div class="ficha-pe"><span class="valor"><small>R$</small>17,90</span>
+<a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero este</a></div></div></article><article class="ficha f-amarelo"><div class="ficha-capa"><img src="img/web/capa_raciocinio.webp" width="420" height="595" alt="Pacote Raciocínio" loading="lazy" decoding="async" class=""></div><div class="ficha-info">
+<h4>Pacote Raciocínio</h4><p>Sudoku, Sequências, Copie na Grade, Categorias, Sombras e Formas</p><div class="ficha-pe"><span class="valor"><small>R$</small>17,90</span>
+<a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero este</a></div></div></article><article class="ficha f-rosa"><div class="ficha-capa"><img src="img/web/capa_mente50.webp" width="420" height="595" alt="Mente Ativa 50+" loading="lazy" decoding="async" class=""></div><div class="ficha-info">
+<h4>Mente Ativa 50+</h4><p>70 cartas de desafios para os avós, com respostas e caixinha</p><div class="ficha-pe"><span class="valor"><small>R$</small>17,90</span>
+<a class="btn-zap" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero este</a></div></div></article></div>
+<div class="kit"><div class="kit-txt"><span class="carimbo">Mais escolhido</span><h3>Kit Completo Neuroninhos</h3>
+<p>Todos os materiais juntos: Volume 1, Volume 2, Cena na Memória, Jogo da Memória e Mente Ativa 50+. Mais de 300 atividades e 5 baralhos com caixinha.</p>
+<p class="de">Comprando separado: R$ 103,40</p>
+<div class="kit-pe"><span class="valor grande"><small>R$</small>47</span><a class="btn btn-vermelho" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Quero o Kit Completo</a></div>
+<p class="obs">Já comprou um mini ou um pacote? Paga só a diferença.</p></div>
+<div class="kit-img"><img src="img/web/v1_caixa.webp" width="640" height="452" alt="Caixinha de montar" loading="lazy" decoding="async" class=""><img src="img/web/capa_memoria.webp" width="420" height="595" alt="Pacote Memória" loading="lazy" decoding="async" class=""></div></div>
+<p class="garantia">Garantia de 7 dias: se não gostar, devolvemos o valor pelo Pix.</p>
+</div></section>
+
+<section class="faixa"><div class="wrap faq-wrap"><div><p class="lapis">perguntas frequentes</p><h2 class="h2">Ficou alguma dúvida?</h2>
+<a class="btn btn-branco" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact">Perguntar no WhatsApp</a></div><div class="faq"><details><summary>Como recebo o material?</summary><p>Pelo WhatsApp. Toque no botão, a mensagem já vai pronta. Você paga no Pix e recebe o PDF na hora. É digital: imprima em casa ou na papelaria quantas vezes quiser.</p></details><details><summary>Serve para o meu filho?</summary><p>As atividades treinam atenção, memória, coordenação e raciocínio em 3 níveis, para crianças de 4 a 10 anos, incluindo crianças autistas, com TDAH, síndrome de Down ou atraso no desenvolvimento. Na dúvida, comece pelo material grátis ou chame no WhatsApp e conte sobre a criança.</p></details><details><summary>Substitui a terapia?</summary><p>Não. É um material para brincar e estimular em casa ou na escola, entre uma sessão e outra. Ele complementa o trabalho dos profissionais que acompanham a criança.</p></details><details><summary>Sou professora ou terapeuta. Posso usar com meus alunos?</summary><p>Pode. Imprima e aplique com quantas crianças quiser. Só não é permitido revender ou repassar o arquivo.</p></details><details><summary>Comprei um material menor. Para ter o Kit Completo pago tudo de novo?</summary><p>Não. Quem já comprou paga só a diferença para subir para o Kit Completo.</p></details><details><summary>Como funciona o Calendário do Advento?</summary><p>São 24 missões curtas, uma por dia de 1 a 24 de dezembro. Começou depois do dia 1? Faça duas por dia ou siga do dia em que está.</p></details><details><summary>E se eu não gostar?</summary><p>Você tem 7 dias. Se não gostar, devolvemos o valor pelo Pix.</p></details></div></div></section>
+
+<section class="final folha"><div class="wrap final-in"><h2>Dez minutos por dia, na mesa da cozinha, já fazem diferença.</h2>
+<div class="acoes centro"><a class="btn btn-verde" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Lead">Receber o 1º material grátis</a><a class="btn btn-branco" href="#loja">Ver todos os materiais</a></div></div></section>
+
+<footer class="rodape"><div class="wrap"><p><b>Neuroninhos</b> · materiais lúdicos e pedagógicos para imprimir.</p>
+<p>Este material apoia o desenvolvimento, mas não substitui avaliação nem acompanhamento de profissionais de saúde. Uso pessoal: proibido revender ou compartilhar o arquivo.</p></div></footer>
+<a class="zap-flut" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Contact" aria-label="Falar no WhatsApp">
+<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg></a>
+<div class="barra-zap"><a class="btn btn-verde" href="#whatsapp-pendente" target="_blank" rel="noopener" data-evento="Lead">Receber o 1º material grátis</a></div>
+<script>document.addEventListener('click',function(ev){var a=ev.target.closest('[data-evento]');if(!a)return;
+if(a.getAttribute('href')==='#whatsapp-pendente'){ev.preventDefault();}
+try{if(window.fbq)fbq('track',a.dataset.evento);}catch(e){}});</script></body></html>
