@@ -1,0 +1,222 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pacote Memória · Neuroninhos</title><meta name="description" content="Cartas do O que sumiu?, Cena na Memória e Lista de Compras em PDF para treinar a memória brincando e sem tela. R$ 19,90, recebe na hora pelo WhatsApp."><meta property="og:title" content="Pacote Memória · Neuroninhos"><meta property="og:description" content="Cartas do O que sumiu?, Cena na Memória e Lista de Compras em PDF para treinar a memória brincando e sem tela. R$ 19,90, recebe na hora pelo WhatsApp.">
+<meta property="og:image" content="https://neuroninhos.com.br/img/og.jpg"><link rel="canonical" href="https://neuroninhos.com.br/memoria/"><link rel="icon" href="../favicon.png">
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5HPFTKJS');</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Gochi+Hand&family=Nunito:wght@400;700&display=swap"><style>
+/* Layout: folha de caderno pautado (linhas azuis + margem vermelha) alternando com faixas lisas; uma lousa verde e um bloco de Natal; materiais aparecem como páginas presas com fita */
+:root { --papel: #FFFEF7; --pauta: #D6E6F5; --margem: #F4A3A0; --grafite: #2B2D42; --grafite-2: #5B5E76;
+  --vermelho: #E5383B; --vermelho-esc: #B8242A; --azul: #2F7DE1; --verde: #22955A; --verde-esc: #17723F; --amarelo: #FFC93C; --rosa: #F27BA8;
+  --lousa: #234A3A; --natal: #FDF1E7; --branco: #FFFFFF;
+  --f-tit: 'Baloo 2', 'Trebuchet MS', sans-serif; --f-txt: 'Nunito', 'Segoe UI', sans-serif; --f-mao: 'Gochi Hand', 'Comic Sans MS', cursive; color-scheme: light }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--papel); color: var(--grafite); font: 400 1.0625rem/1.65 var(--f-txt) }
+h1, h2, h3, h4 { font-family: var(--f-tit); font-weight: 700; line-height: 1.08; margin: 0; text-wrap: balance }
+p { margin: 0 } img { max-width: 100%; height: auto; display: block } ul, ol { margin: 0; padding: 0 }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)) }
+.faixa { padding-block: clamp(3.5rem, 8vw, 6rem) }
+.folha { background-color: var(--papel); background-image: linear-gradient(90deg, transparent calc(max(16px, 3vw) + 34px), var(--margem) calc(max(16px, 3vw) + 34px) calc(max(16px, 3vw) + 36px), transparent calc(max(16px, 3vw) + 36px)),
+  repeating-linear-gradient(transparent 0 33px, var(--pauta) 33px 34px) }
+.lapis { font: 400 1.45rem/1.2 var(--f-mao); color: var(--vermelho-esc); margin-bottom: .5rem; transform: rotate(-1.5deg); transform-origin: left }
+.h2 { font-size: clamp(2rem, 4.4vw, 3.1rem); max-width: 22ch; margin-bottom: 2.2rem }
+.giz { background: linear-gradient(transparent 58%, rgba(255,201,60,.85) 58% 92%, transparent 92%); -webkit-box-decoration-break: clone; box-decoration-break: clone; padding: 0 .12em }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; font: 700 1.1rem var(--f-tit); text-decoration: none; padding: .95rem 1.6rem; border-radius: 14px; border: 2.5px solid var(--grafite); box-shadow: 4px 4px 0 var(--grafite); transition: transform .12s, box-shadow .12s; text-align: center }
+.btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--grafite) } .btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--grafite) }
+.btn:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid var(--azul); outline-offset: 3px }
+.btn-vermelho { background: var(--vermelho); color: var(--branco) } .btn-verde { background: var(--verde); color: var(--branco) }
+.btn-branco { background: var(--branco); color: var(--grafite) } .btn-tinta { background: var(--grafite); color: var(--branco) } .pequeno { padding: .55rem 1rem; font-size: .98rem; box-shadow: 3px 3px 0 var(--vermelho) }
+.carimbo { display: inline-block; font: 700 .85rem var(--f-tit); letter-spacing: .08em; text-transform: uppercase; color: var(--vermelho); border: 2.5px solid currentColor; border-radius: 8px; padding: .2rem .7rem; transform: rotate(-3deg); margin-bottom: .9rem }
+.carimbo.verde { color: var(--verde) }
+.fita { position: absolute; top: -12px; left: 50%; width: 92px; height: 26px; transform: translateX(-50%) rotate(-4deg); background: rgba(255,201,60,.75); box-shadow: 0 1px 2px rgba(0,0,0,.08); z-index: 2 }
+
+.topo { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--papel); border-bottom: 2px dashed var(--pauta) }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 21; background: var(--papel) }
+.topo-in { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: .7rem }
+.logo { font: 800 1.6rem var(--f-tit); color: var(--vermelho); text-decoration: none; letter-spacing: -.01em }
+
+.hero { position: relative; padding-block: clamp(3.5rem, 7vw, 5.5rem) clamp(3.5rem, 8vw, 6rem) }
+.espiral { position: absolute; top: 14px; left: 0; right: 0; height: 22px; background: radial-gradient(circle at 12px 11px, var(--grafite) 0 5px, transparent 5.5px) 0 0 / 38px 22px repeat-x; opacity: .85 }
+.hero-in { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(2rem, 5vw, 4rem); align-items: center }
+.hero-txt { min-width: 0; display: grid; gap: 1.3rem }
+.hero h1 { font-size: clamp(2.4rem, 5.6vw, 4.2rem); line-height: 1.02 }
+.lead { font-size: 1.2rem; color: var(--grafite-2); max-width: 34rem }
+.acoes { display: flex; flex-wrap: wrap; gap: .9rem } .acoes.centro { justify-content: center }
+.publico { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem }
+.publico-tit { font: 400 1.25rem var(--f-mao); color: var(--azul); margin-bottom: -.6rem }
+.publico a { display: inline-block; font-weight: 700; font-size: .92rem; color: var(--grafite); text-decoration: none; background: var(--branco); border: 2px solid var(--grafite); border-radius: 999px; padding: .25rem .85rem; box-shadow: 2px 2px 0 var(--grafite); transition: transform .12s, box-shadow .12s }
+.publico a::after { content: " →"; color: var(--vermelho) }
+.publico a:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--vermelho); background: #FFF0B3 }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth } } [id] { scroll-margin-top: 5.5rem }
+.comece-nota { color: var(--grafite-2); max-width: 46rem; margin: -1.2rem 0 2rem }
+.perfis { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.3rem }
+.perfil { background: var(--branco); border: 2.5px solid var(--grafite); border-radius: 18px; padding: 1.3rem; display: grid; gap: .6rem; align-content: start; transition: box-shadow .2s, transform .2s }
+.perfil h3 { font-size: 1.45rem } .perfil > p { color: var(--grafite-2); font-size: .98rem }
+.perfil ul { list-style: none; display: grid; gap: .55rem; margin-top: .3rem }
+.perfil li { display: grid; grid-template-columns: 44px 1fr auto; gap: .7rem; align-items: center; border-top: 2px dashed var(--pauta); padding-top: .55rem }
+.perfil li img { border-radius: 4px; box-shadow: 0 2px 6px rgba(43,45,66,.18) } .perfil li span { min-width: 0; display: grid; line-height: 1.25 }
+.perfil li small { color: var(--grafite-2); font-weight: 700 }
+.perfil:target { box-shadow: 8px 8px 0 var(--amarelo); transform: rotate(-.6deg); border-color: var(--vermelho) }
+.perfil:target h3 { background: linear-gradient(transparent 58%, rgba(255,201,60,.85) 58% 92%, transparent 92%); justify-self: start }
+.hero-mesa { position: relative; min-width: 0; height: clamp(380px, 46vw, 540px) }
+.hero-mesa figure { position: absolute; margin: 0; background: var(--branco); padding: 8px; box-shadow: 0 6px 14px rgba(43,45,66,.18); width: 54% }
+.hero-mesa .p1 { left: 0; top: 4%; transform: rotate(-6deg) } .hero-mesa .p2 { right: 0; top: 0; transform: rotate(5deg) } .hero-mesa .p3 { left: 23%; top: 30%; transform: rotate(-1deg); z-index: 3 }
+.nota-lapis { position: absolute; right: 2%; bottom: -6%; font: 400 1.35rem/1.15 var(--f-mao); color: var(--azul); transform: rotate(-6deg); z-index: 4 }
+
+.natal { background: var(--natal); border-block: 3px dashed var(--vermelho); padding-block: clamp(3.5rem, 7vw, 5rem) }
+.natal-in { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(2rem, 5vw, 4rem); align-items: center }
+.natal-img { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; min-width: 0 }
+.natal-img figure { position: relative; margin: 0; background: var(--branco); padding: 8px; box-shadow: 0 5px 12px rgba(43,45,66,.16) }
+.natal-img figure:first-child { transform: rotate(-3deg) } .natal-img figure:last-child { transform: rotate(3deg) translateY(24px) }
+.natal-txt { min-width: 0; display: grid; gap: 1rem; justify-items: start }
+.natal-txt h2 { font-size: clamp(2rem, 4.2vw, 3rem); color: var(--vermelho-esc) }
+.natal-txt > p { font-size: 1.1rem; max-width: 36rem }
+.checks { list-style: none; display: grid; gap: .45rem }
+.checks li { padding-left: 1.9rem; position: relative; font-weight: 700 } .checks li::before { content: "✓"; position: absolute; left: 0; top: -.1rem; font: 400 1.5rem/1 var(--f-mao); color: var(--verde) }
+.natal-pe, .kit-pe { display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; margin-top: .4rem }
+.valor { font: 800 2.2rem/1 var(--f-tit); color: var(--grafite) } .valor small { font-size: .45em; margin-right: .15em; vertical-align: .9em } .valor.grande { font-size: 3.2rem }
+
+.bilhetes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem }
+.virada-linha { margin-top: 3rem; display: flex; flex-wrap: wrap; gap: 1.5rem 2.5rem; align-items: center; justify-content: space-between } .virada-linha .virada { margin: 0 }
+.mini-nota { font: 400 1.2rem var(--f-mao); color: var(--verde-esc); margin-top: -.6rem }
+.btn-amarelo { background: var(--amarelo); color: var(--grafite); margin-top: 1.4rem }
+.passos-linha { list-style: none; counter-reset: p; display: flex; flex-wrap: wrap; gap: .6rem 1.6rem; margin: -1rem 0 2rem; font-size: 1rem }
+.passos-linha li { counter-increment: p; display: flex; align-items: center; gap: .5rem } .passos-linha li::before { content: counter(p); width: 1.8rem; height: 1.8rem; flex: none; border-radius: 50%; background: var(--azul); color: var(--branco); display: grid; place-items: center; font: 800 .95rem var(--f-tit); border: 2px solid var(--grafite) }
+.faq-wrap .btn { margin-top: -1rem }
+.barra-zap { display: none }
+.bilhete { margin: 0; padding: 1.4rem 1.3rem 1.6rem; font: 400 1.38rem/1.3 var(--f-mao); transform: rotate(var(--r)); box-shadow: 0 4px 8px rgba(43,45,66,.12); position: relative }
+.bilhete::before { content: "“"; display: block; font: 800 2.4rem/0.6 var(--f-tit); opacity: .35; margin-bottom: .4rem }
+.b-amarelo { background: #FFF0B3 } .b-rosa { background: #FFDCE7 } .b-azul { background: #DCEBFF } .b-verde { background: #DDF4E4 }
+.virada { margin-top: 3rem; font: 700 clamp(1.5rem, 3.2vw, 2.2rem)/1.25 var(--f-tit); max-width: 32ch }
+
+.habs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem }
+.hab { display: grid; grid-template-columns: 130px 1fr; gap: 1.1rem; align-items: center; background: var(--branco); border: 2.5px solid var(--grafite); border-radius: 18px; padding: 1rem }
+.hab > div { min-width: 0 } .hab-img img { border-radius: 6px; border: 1px solid #e4e6ee }
+.etiqueta { display: inline-block; font: 700 1.25rem var(--f-tit); padding: .1rem .8rem; border-radius: 8px; margin-bottom: .35rem; color: var(--branco) }
+.h-vermelho .etiqueta { background: var(--vermelho) } .h-azul .etiqueta { background: var(--azul) } .h-verde .etiqueta { background: var(--verde) } .h-amarelo .etiqueta { background: var(--amarelo); color: var(--grafite) }
+.hab p { color: var(--grafite-2) }
+.extras { margin-top: 2rem; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem }
+.extras p { border-top: 3px solid var(--grafite); padding-top: .7rem; color: var(--grafite-2) } .extras b { color: var(--grafite); display: block; font-family: var(--f-tit); font-size: 1.1rem }
+
+.lousa { background: var(--lousa); color: #F3F6EE; padding-block: clamp(3.5rem, 7vw, 5rem); border-top: 14px solid #8B5A34; border-bottom: 14px solid #8B5A34 }
+.lousa-in { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: center }
+.lousa h2 { font-size: clamp(1.9rem, 3.8vw, 2.7rem); font-weight: 600 } .giz-branco { color: var(--amarelo) }
+.lousa ul { list-style: none; display: grid; gap: .9rem; min-width: 0 }
+.lousa li { font: 400 1.4rem/1.3 var(--f-mao); padding-left: 1.8rem; position: relative } .lousa li::before { content: "★"; position: absolute; left: 0; color: var(--amarelo); font-size: 1.1rem; top: .15rem }
+
+.isca { display: grid; grid-template-columns: 180px 1fr; gap: 1.6rem; align-items: center; background: var(--branco); border: 2.5px dashed var(--verde); border-radius: 20px; padding: 1.4rem; margin-bottom: 2.6rem }
+.isca > div { min-width: 0; display: grid; gap: .6rem; justify-items: start } .isca h3 { font-size: 1.8rem } .isca-img img { border-radius: 10px; transform: rotate(-3deg) }
+.degrau { font-size: 1.5rem; margin: 0 0 1.1rem; display: inline-block; background: linear-gradient(transparent 62%, rgba(47,125,225,.25) 62%) }
+.fichas { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1.2rem; margin-bottom: 2.6rem }
+.ficha { background: var(--branco); border: 2px solid var(--grafite); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; position: relative }
+.ficha::before { content: ""; height: 8px; background: var(--c, var(--vermelho)) }
+.f-vermelho { --c: var(--vermelho) } .f-azul { --c: var(--azul) } .f-verde { --c: var(--verde) } .f-amarelo { --c: var(--amarelo) } .f-rosa { --c: var(--rosa) }
+.ficha-capa { background: #F4F6FA; padding: 12px 18px 0 } .ficha-capa img { box-shadow: 0 3px 8px rgba(43,45,66,.15) }
+.ficha-info { padding: 1rem; display: flex; flex-direction: column; gap: .4rem; flex: 1; background: repeating-linear-gradient(var(--branco) 0 25px, #E3EEF8 25px 26px) }
+.ficha-info h4 { font-size: 1.2rem } .ficha-info p { font-size: .94rem; color: var(--grafite-2); flex: 1 }
+.ficha-pe { display: flex; justify-content: space-between; align-items: center; gap: .5rem; margin-top: .5rem } .ficha-pe .valor { font-size: 1.6rem }
+.btn-zap { font: 700 1rem var(--f-tit); color: var(--branco); background: var(--verde); text-decoration: none; padding: .55rem 1rem; border-radius: 10px; border: 2px solid var(--grafite) }
+.btn-zap:hover { background: var(--verde-esc) }
+.kit { display: grid; grid-template-columns: 1.3fr .7fr; gap: 2rem; align-items: center; background: var(--amarelo); border: 3px solid var(--grafite); border-radius: 22px; padding: clamp(1.4rem, 4vw, 2.6rem); box-shadow: 8px 8px 0 var(--grafite) }
+.kit-txt { min-width: 0; display: grid; gap: .7rem; justify-items: start } .kit h3 { font-size: clamp(1.9rem, 4vw, 2.6rem) } .kit .carimbo { background: var(--branco) }
+.de { text-decoration: line-through; color: var(--grafite-2); font-weight: 700 } .obs { font: 400 1.3rem var(--f-mao) }
+.kit-img { position: relative; min-width: 0; display: grid; gap: .8rem } .kit-img img { border: 6px solid var(--branco); box-shadow: 0 5px 10px rgba(43,45,66,.18) }
+.kit-img img:first-child { transform: rotate(3deg) } .kit-img img:last-child { transform: rotate(-3deg); width: 70%; justify-self: end }
+
+.galeria { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.6rem 1.2rem }
+.galeria figure { position: relative; margin: 0; background: var(--branco); padding: 8px 8px 0; box-shadow: 0 10px 22px rgba(43,45,66,.15); transform: rotate(var(--r)) }
+.galeria figcaption { font: 400 1.15rem/1.2 var(--f-mao); text-align: center; padding: .5rem 0 .6rem }
+
+.mural { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6rem 1.2rem }
+.recado { margin: 0; background: var(--branco); padding: 1rem; box-shadow: 0 10px 22px rgba(43,45,66,.14); transform: rotate(var(--r)); display: grid; gap: .7rem }
+.recado blockquote { margin: 0; font-size: 1.02rem } .recado figcaption { font-size: .9rem; color: var(--grafite-2) }
+.recado.vazio .espaco { min-height: 150px; border: 2px dashed #B9C3D6; border-radius: 10px; display: grid; place-items: center; text-align: center; padding: 1rem; color: var(--grafite-2); font: 400 1.2rem/1.25 var(--f-mao) }
+.aviso-prev { grid-column: 1 / -1; background: #FFF0B3; border-radius: 10px; padding: .8rem 1rem; font-weight: 700 }
+
+.passos { list-style: none; counter-reset: p; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem }
+.passos li { counter-increment: p; background: var(--branco); border: 2.5px solid var(--grafite); border-radius: 18px; padding: 1.3rem; position: relative; padding-top: 2.4rem }
+.passos li::before { content: counter(p); position: absolute; top: -1.2rem; left: 1rem; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: var(--azul); color: var(--branco); display: grid; place-items: center; font: 800 1.3rem var(--f-tit); border: 2.5px solid var(--grafite) }
+.passos b { font-family: var(--f-tit); font-size: 1.15rem; display: block }
+.garantia { margin-top: 2rem; font: 400 1.5rem var(--f-mao); color: var(--verde-esc) }
+.faq-wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: 2rem } .faq-wrap > div { min-width: 0 }
+.faq details { border-bottom: 2px dashed var(--pauta); padding: 1rem 0 } .faq summary { font: 700 1.15rem var(--f-tit); cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 1rem }
+.faq summary::after { content: "+"; font-size: 1.6rem; line-height: 1; color: var(--vermelho) } .faq details[open] summary::after { content: "−" }
+.faq summary::-webkit-details-marker { display: none } .faq details p { margin-top: .6rem; color: var(--grafite-2) }
+.final { padding-block: clamp(4rem, 9vw, 6.5rem); text-align: center } .final-in { display: grid; gap: 2rem; justify-items: center }
+.final h2 { font-size: clamp(2rem, 4.6vw, 3.2rem); max-width: 22ch }
+.rodape { background: var(--grafite); color: #D9DBE7; padding-block: 2.2rem 6rem; font-size: .92rem } .rodape .wrap { display: grid; gap: .6rem }
+.zap-flut { position: fixed; right: calc(18px + env(safe-area-inset-right, 0px)); bottom: calc(18px + env(safe-area-inset-bottom, 0px)); width: 60px; height: 60px; border-radius: 50%; background: #1FAF5A; color: var(--branco); display: grid; place-items: center; border: 2.5px solid var(--grafite); box-shadow: 3px 3px 0 var(--grafite); z-index: 30 }
+@media (max-width: 1200px) { .folha { background-image: linear-gradient(90deg, transparent 8px, var(--margem) 8px 10px, transparent 10px), repeating-linear-gradient(transparent 0 33px, var(--pauta) 33px 34px) } }
+@media (max-width: 880px) {
+  .barra-zap { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 29; background: var(--papel); border-top: 2px solid var(--grafite); padding: .6rem max(12px, env(safe-area-inset-right, 0px)) calc(.6rem + env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px)) }
+  .barra-zap .btn { width: 100%; box-shadow: 3px 3px 0 var(--grafite) } .zap-flut { display: none } .rodape { padding-bottom: 7rem }
+  .topo .pequeno { font-size: .85rem; padding: .45rem .7rem }
+  .hero-in, .natal-in, .lousa-in, .faq-wrap, .kit { grid-template-columns: 1fr }
+  .bilhetes, .mural, .passos { grid-template-columns: 1fr } .habs { grid-template-columns: 1fr } .extras, .galeria { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .hero-mesa { height: clamp(320px, 88vw, 460px) } .natal-img figure:last-child { transform: rotate(3deg) }
+}
+@media (max-width: 520px) { .hab { grid-template-columns: 90px 1fr } .isca { grid-template-columns: 1fr } .isca-img { max-width: 150px } .lapis { font-size: 1.3rem } }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none } }
+
+.hero-p { padding-block: clamp(2rem, 6vw, 4.5rem) }
+.hero-p .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center }
+.hero-p h1 { font-size: clamp(2.3rem, 6vw, 4rem); letter-spacing: -.02em }
+.hero-p .sub { font-size: 1.2rem; margin-top: 1rem; max-width: 34ch; color: var(--grafite-2) }
+.compra { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.4rem; margin-top: 1.6rem }
+.grande-btn { font-size: 1.25rem; padding: 1.05rem 1.8rem }
+.como { font-size: .98rem; color: var(--grafite-2); margin-top: .9rem }
+.capa-p { position: relative; max-width: 380px; justify-self: center; transform: rotate(2deg); background: #fff; padding: 10px; box-shadow: 0 14px 30px rgba(0,0,0,.16) }
+.ativs { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 1.6rem }
+.ativ { min-width: 0 } .ativ h3 { font-size: 1.3rem; margin-top: .9rem } .ativ p { font-size: .98rem; color: var(--grafite-2); margin-top: .3rem }
+.ativ-img { position: relative; background: #fff; padding: 8px; box-shadow: 0 8px 18px rgba(0,0,0,.12) }
+.ativ:nth-child(odd) .ativ-img { transform: rotate(-1.5deg) } .ativ:nth-child(even) .ativ-img { transform: rotate(1.5deg) }
+.pontos { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.2rem }
+.ponto { background: #fff; border: 2.5px solid var(--grafite); border-radius: 16px; padding: 1.2rem 1.3rem; box-shadow: 4px 4px 0 var(--amarelo) }
+.ponto b { display: block; font: 700 1.25rem var(--f-tit); margin-bottom: .3rem }
+.fim { text-align: center } .fim .h2 { margin-inline: auto } .fim .compra { justify-content: center }
+.aviso { font-size: .9rem; color: var(--grafite-2); max-width: 60ch; margin: 1.6rem auto 0 }
+.barra-p { display: none }
+@media (max-width: 760px) {
+  .hero-p .wrap { grid-template-columns: 1fr } .capa-p { max-width: 260px; order: -1 }
+  .barra-p { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: var(--papel); border-top: 2px dashed var(--pauta);
+    padding: .7rem max(16px, env(safe-area-inset-right, 0px)) calc(.7rem + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)) }
+  .barra-p .btn { width: 100% } .rodape { padding-bottom: 7rem }
+}
+</style></head><body><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5HPFTKJS" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><header class="topo"><div class="wrap topo-in"><a class="logo" href="../">Neuroninhos</a>
+<a class="btn btn-branco pequeno" href="https://wa.me/5547992913125?text=Oi%21%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20Pacote%20Mem%C3%B3ria." target="_blank" rel="noopener" data-evento="Contact">Tirar dúvida</a></div></header>
+<main>
+<section class="hero-p folha"><div class="wrap">
+<div><span class="carimbo">PDF para imprimir</span>
+<h1>Pacote Memória</h1>
+<p class="sub">Cartas e cenas para a criança treinar a memória: guardar, lembrar e contar o que viu. <span class="giz">Brincando e sem tela.</span></p>
+<div class="compra"><span class="valor grande"><small>R$</small>19,90</span><a class="btn btn-verde grande-btn" href="https://wa.me/5547992913125?text=Oi%21%20Quero%20o%20Pacote%20Mem%C3%B3ria%20%28R%24%2019%2C90%29." target="_blank" rel="noopener" data-evento="Contact">Quero por R$ 19,90</a></div>
+<p class="como">Você paga no Pix e recebe o PDF na hora, pelo WhatsApp.</p></div>
+<div class="capa-p"><span class="fita"></span><img src="../img/web/capa_memoria.webp" width="420" height="595" alt="Pacote Memória" fetchpriority="high" decoding="async" class=""></div>
+</div></section>
+
+<section class="faixa"><div class="wrap">
+<p class="lapis">o que vem no pacote</p><h2 class="h2">3 atividades, com níveis que vão subindo</h2>
+<div class="ativs"><article class="ativ"><div class="ativ-img"><span class="fita"></span><img src="../img/web/v1_detetive.webp" width="640" height="906" alt="Detetive: o que sumiu?" loading="lazy" decoding="async" class=""></div>
+<h3>Detetive: o que sumiu?</h3><p>Olhar a carta mestra, guardar na cabeça e descobrir qual figura o detetive escondeu.</p></article><article class="ativ"><div class="ativ-img"><span class="fita"></span><img src="../img/web/cena_1.webp" width="640" height="906" alt="Cena na Memória" loading="lazy" decoding="async" class=""></div>
+<h3>Cena na Memória</h3><p>Observar uma cena do dia a dia por alguns segundos e responder perguntas sobre ela.</p></article><article class="ativ"><div class="ativ-img"><span class="fita"></span><img src="../img/web/cena_3.webp" width="640" height="906" alt="Mais cenas" loading="lazy" decoding="async" class=""></div>
+<h3>Mais cenas</h3><p>Parque, rua, zoológico e outros lugares, com perguntas que vão ficando mais difíceis.</p></article><article class="ativ"><div class="ativ-img"><span class="fita"></span><img src="../img/web/v2_lista.webp" width="640" height="906" alt="Lista de Compras" loading="lazy" decoding="async" class=""></div>
+<h3>Lista de Compras</h3><p>Ler a listinha, esconder e lembrar o que precisava comprar. Treina a memória do dia a dia.</p></article></div></div></section>
+
+<section class="faixa folha"><div class="wrap">
+<h2 class="h2">Como usar em casa</h2>
+<div class="pontos">
+<div class="ponto"><b>10 minutos por dia</b>Uma carta ou uma cena por vez, na mesa da cozinha. Vira brincadeira de família.</div>
+<div class="ponto"><b>Começa pelo nível 1</b>Acertar logo de cara dá confiança. Quando ficar fácil, sobe de nível.</div>
+<div class="ponto"><b>Imprime quantas vezes quiser</b>O PDF é seu: em casa, na papelaria ou para a escola.</div>
+<div class="ponto"><b>7 dias de garantia</b>Não gostou? Devolvemos o valor pelo Pix.</div>
+</div></div></section>
+
+<section class="faixa fim"><div class="wrap">
+<h2 class="h2">Pronto para imprimir hoje</h2>
+<div class="compra"><span class="valor grande"><small>R$</small>19,90</span><a class="btn btn-verde grande-btn" href="https://wa.me/5547992913125?text=Oi%21%20Quero%20o%20Pacote%20Mem%C3%B3ria%20%28R%24%2019%2C90%29." target="_blank" rel="noopener" data-evento="Contact">Quero por R$ 19,90</a></div>
+<p class="como">Já comprou e quer o Kit Completo depois? Você paga só a diferença.</p>
+<p class="aviso">Material para brincar e estimular em casa ou na escola. Não substitui o acompanhamento dos profissionais que cuidam da criança.</p>
+</div></section>
+</main>
+<footer class="rodape"><div class="wrap"><p>Neuroninhos · atividades para imprimir</p><p><a href="../" style="color:inherit">Ver todos os materiais</a></p></div></footer>
+<div class="barra-p"><a class="btn btn-verde " href="https://wa.me/5547992913125?text=Oi%21%20Quero%20o%20Pacote%20Mem%C3%B3ria%20%28R%24%2019%2C90%29." target="_blank" rel="noopener" data-evento="Contact">Quero por R$ 19,90</a></div><script>document.addEventListener('click',function(ev){var a=ev.target.closest('[data-evento]');if(!a)return;
+if(a.getAttribute('href')==='#whatsapp-pendente'){ev.preventDefault();}
+window.dataLayer=window.dataLayer||[];
+dataLayer.push({event:'whatsapp_clique',evento_meta:a.dataset.evento,botao:(a.textContent||'').trim().slice(0,60)});});</script></body></html>
